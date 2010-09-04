@@ -4,14 +4,17 @@ h2. An Awesome Ruby Blog Engine
 
 Thoth is a blog engine written in Ruby and based on "Ramaze":http://ramaze.net/ and "Sequel":http://sequel.rubyforge.org/. Its simple, elegant architecture, minimalist featureset, and extensible codebase make it both fast and easy to customize.
 
+For a quick visual introduction to Thoth, check out the [[Screenshot Tour]].
+
 h2. Features
 
 * *Blog posts and pages* - Blog posts are taggable and can be commented on, while pages are for non-blog content.
 * *Wiki-style linking* - Easily link between blog posts and pages using wiki-style links.
 * *Glorious markup* - Use "Textile":http://redcloth.org/textile or XHTML for formatting of blog posts, pages, and comments. If you want to, you can even use both at the same time.
 * *Media uploads* - Easily upload images, videos, and other files and include them in your blog posts and pages.
+* *Feeds* - RSS 2.0 and Atom 1.0 feeds of recent posts, recent comments, and comments on individual posts.
 * *Painless customization* - You don't have to recreate every single template to customize the look of your site. Custom themes inherit from the default theme, so you only need to override the pieces you want to change. This makes upgrading easier as well.
-* *Plugin support* - It's easy to add custom functionality to Thoth by creating simple plugins. You can even share your plugins with other Thoth users by distributing them as gems. Thoth already includes plugins for Flickr, Delicious, and Twitter.
+* *Plugins* - It's easy to add custom functionality to Thoth by creating simple plugins. You can even share your plugins with other Thoth users by distributing them as gems. Thoth already includes plugins for Flickr, Delicious, and Twitter.
 * *Easy administration* - Other blog software requires you to switch to a clunky administration interface to perform administrative tasks, but Thoth's administrator tools are integrated right into the blog itself as contextual toolbar icons.
 * *High performance* - Even with caching disabled, Thoth can handle 20 to 30 requests per second on a decent server without breaking a sweat. With caching on (which is the default configuration), that number jumps to upwards of 300 requests per second. 
 
