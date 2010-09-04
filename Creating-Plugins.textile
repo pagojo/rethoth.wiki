@@ -28,7 +28,7 @@ end; end
 
 h2. Calling a Plugin
 
-It'd be nice to have your recent tweets displayed just above the first blog post on your blog's index page, don't you think? Let's make that happen. If you've read the [[Creating custom themes]] guide, you probably already have some idea of what to do now, but I'll reiterate just to make sure.
+It'd be nice to have your recent tweets displayed just above the first blog post on your blog's index page, don't you think? Let's make that happen. If you've read the [[Creating Custom Themes]] guide, you probably already have some idea of what to do now, but I'll reiterate just to make sure.
 
 First, create a new directory under your Thoth home directory to hold your custom views, then copy the default @view/index.rhtml@ file into it, since that's the file you'll want to modify. If you're not sure where the default views are, run @thoth --help@ to find out.
 
