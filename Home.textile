@@ -42,6 +42,7 @@ Now open up @thoth.conf@ in your favorite editor and customize it to your liking
 When you're ready, start Thoth by running:
 
 <pre>
+# thoth --migrate
 # thoth
 </pre>
 
