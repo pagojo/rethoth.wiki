@@ -39,10 +39,15 @@ First, create a new Thoth home directory. This is where your blog's config file 
 
 Now open up @thoth.conf@ in your favorite editor and customize it to your liking (or you can leave it alone for now if you just want to get Thoth running quickly with all the default settings). There are lots of helpful comments to explain what all the different options are.
 
-When you're ready, start Thoth by running:
+Apply the @thoth.conf@ options by running:
 
 <pre>
 # thoth --migrate
+</pre>
+
+When you're ready, start Thoth by running:
+
+<pre>
 # thoth
 </pre>
 
