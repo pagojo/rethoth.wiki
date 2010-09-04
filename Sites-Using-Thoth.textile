@@ -1,5 +1,6 @@
 We've seen Thoth running on the following websites:
 
+* "AleksKrotoski.xom":http://alekskrotoski.com/
 * "Faerye Net":http://faerye.net/
 * "payperkick.com":http://blog.payperkick.com/
 * "Rohan Kennedy":http://www.rohankennedy.com/
