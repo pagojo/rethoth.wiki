@@ -1,0 +1,7 @@
+We've seen Thoth running on the following websites:
+
+* "Faerye Net":http://faerye.net/
+* "payperkick.com":http://blog.payperkick.com/
+* "Rohan Kennedy":http://www.rohankennedy.com/
+* "wonko.com":http://wonko.com/ (developer's site)
+* "zoot":http://blog.zootzone.com/
