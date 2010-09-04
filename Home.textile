@@ -1,3 +1,5 @@
+h2. An Awesome Ruby Blog Engine
+
 Thoth is a blog engine written in Ruby and based on "Ramaze":http://ramaze.net/ and "Sequel":http://sequel.rubyforge.org/. Its simple, elegant architecture, minimalist featureset, and extensible codebase make it both fast and easy to customize.
 
 h2. Features
