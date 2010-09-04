@@ -1,7 +1,7 @@
 A typical Thoth theme consists of two parts:
 
-# Static resources, such as images, CSS, and JavaScript. These live in the <tt>public</tt> directory. Anything you put in this directory will be visible to the entire world (thus the name).
-# Dynamic templates, or views. These live in the <tt>view</tt> directory.
+# Static resources, such as images, CSS, and JavaScript. These live in the @public@ directory. Anything you put in this directory will be visible to the entire world (thus the name).
+# Dynamic templates, or views. These live in the @view@ directory.
 
 Thoth comes with a default set of views and public files. To find out where the defaults are located, run @thoth --help@ and look for the "Default Directories" section. Spend a minute or two poking around those directories to see how they're laid out.
 
@@ -21,7 +21,7 @@ mkdir -p awesome/public/css
 mkdir awesome/view
 </pre>
 
-Now open up <tt>~/mysite/thoth.conf</tt> and configure your new theme directories:
+Now open up @~/mysite/thoth.conf@ and configure your new theme directories:
 
 <pre>
 theme {
@@ -36,7 +36,7 @@ h2. Customizing CSS
 
 The quickest and easiest way to change the look of your Thoth site is to customize the CSS. CSS allows you to change colors, background images, and even the positioning of certain elements with very little effort. To make things even easier, you can include Thoth's default CSS and only override the parts you want to change, so you don't need to re-style the entire site.
 
-First, copy <tt>css.rhtml</tt> from the default <tt>view</tt> directory into your custom view directory:
+First, copy @css.rhtml@ from the default @view@ directory into your custom view directory:
 
 <pre>
 cp /path/to/default/view/css.rhtml ~/mysite/awesome/view/
@@ -52,13 +52,13 @@ Now open the copy in your favorite text editor. It should look something like th
 <% end %>
 </pre>
 
-Create a new CSS file in your <tt>awesome/public/css/</tt> directory named <tt>awesome.css</tt>, then open it in your text editor. Add the following CSS:
+Create a new CSS file in your @awesome/public/css/@ directory named @awesome.css@, then open it in your text editor. Add the following CSS:
 
 <pre>
 #hd h1 { background: #1d355f; }
 </pre>
 
-Now switch back to <tt>awesome/view/css.rhtml</tt> and add a reference to your new CSS file:
+Now switch back to @awesome/view/css.rhtml@ and add a reference to your new CSS file:
 
 <pre>
 <link rel="stylesheet" type="text/css" href="/css/thoth.css" />
@@ -77,4 +77,4 @@ Actually, you already customized a view in the previous section. See how easy th
 
 The only thing you need to remember when customizing views is that the directory structure and file names inside your custom view directory need to match those of the default view directory, or else Thoth won't be able to find your views. You can change the contents of the views to your heart's content, just as long as the names match.
 
-Views are primarily XHTML, but they can also contain Ruby code. Use Ruby sparingly, though: <tt>if</tt> statements, loops, and variables are okay, but if you find yourself writing something more complex, you should probably consider implementing it as a [[plugin|Creating Plugins]] instead.
+Views are primarily XHTML, but they can also contain Ruby code. Use Ruby sparingly, though: @if@ statements, loops, and variables are okay, but if you find yourself writing something more complex, you should probably consider implementing it as a [[plugin|Creating Plugins]] instead.
