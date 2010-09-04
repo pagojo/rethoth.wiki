@@ -10,7 +10,7 @@ You could customize Thoth by editing these files directly, but that would be a b
 If you haven't already created a home directory for your Thoth site, do that now. It can be anywhere you like and you can name it whatever you want:
 
 <pre>
-mkdir ~/mysite
+thoth --create ~/mysite
 cd ~/mysite
 </pre>
 
