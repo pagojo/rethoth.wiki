@@ -57,7 +57,7 @@ That loop up at the top is what displays the blog posts. Add your new Twitter fe
 <div id="twitter">
   <ul>
     <% Thoth::Plugin::Twitter.recent_tweets('yourname').each do |tweet| %>
-      <li><%= tweet %></li>
+      <li><%= tweet[:html] %></li>
     <% end %>
   </ul>
 </div>
