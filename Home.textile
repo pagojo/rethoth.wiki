@@ -23,7 +23,7 @@ h2. Installing Thoth
 To install Thoth using RubyGems, open a terminal and type:
 
 <pre>
-# sudo gem install thoth
+# gem install thoth
 </pre>
 
 Depending on your database preferences, you'll also need to install either the @mysql@ gem or the @sqlite3-ruby@ gem to provide the database drivers necessary for whichever database you choose to use.
