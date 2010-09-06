@@ -46,8 +46,8 @@ Now open @~/mysite/custom/view/index.rhtml@ in your text editor. It should look 
 
 <%=
 render_template(:pager,
-    :prev_text => '&laquo; Newer stuff',
-    :next_text => 'Older stuff &raquo;')
+    :prev_text => '« Newer stuff',
+    :next_text => 'Older stuff »')
 %>
 </pre>
 
@@ -68,12 +68,16 @@ That loop up at the top is what displays the blog posts. Add your new Twitter fe
 
 <%=
 render_template(:pager,
-    :prev_text => '&laquo; Newer stuff',
-    :next_text => 'Older stuff &raquo;')
+    :prev_text => '« Newer stuff',
+    :next_text => 'Older stuff »')
 %>
 </pre>
 
 Save the file, restart Thoth, browse to your site, and you should see a lovely Twitter feed staring back at you. Well, maybe not lovely since we haven't added any styles for it, but at least it works. How easy was that?
+
+h2. Debugging
+
+If you run into an issue with a plugin, or need information on the information coming out of Thoth, try running in <code>irb</irb>.  Full instructions are on the [[Debugging]] page.
 
 h2. The Sky's the Limit
 
