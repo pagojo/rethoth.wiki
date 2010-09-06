@@ -23,7 +23,7 @@ At this point you can safely make calls into plugins.  For example, using the Ta
 <pre>
 irb(main):004:0> Thoth::Plugin::Tags.top_tags
 I [2010-09-05 18:56:36 $11360]  INFO | : Loaded plugin: thoth_tags
-=> [[#<Thoth::Tag @values={:name=>"sparklystuff", :id=>1}>, 1], [#<Thoth::Tag @values={:name=>"shinystuff", :id=>2}>, 1]]
+=> '[[#<Thoth::Tag @values={:name=>"sparklystuff", :id=>1}>, 1], [#<Thoth::Tag @values={:name=>"shinystuff", :id=>2}>, 1]]
 </pre>
 
 When you are ready to start the Thoth server:
