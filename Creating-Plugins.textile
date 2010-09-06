@@ -77,7 +77,7 @@ Save the file, restart Thoth, browse to your site, and you should see a lovely T
 
 h2. Debugging
 
-If you run into an issue with a plugin, or need information on the information coming out of Thoth, try running in <code>irb</irb>.  Full instructions are on the [[Debugging]] page.
+If you run into an issue with a plugin, or need information on the information coming out of Thoth, try running in <code>irb</code>.  Full instructions are on the [[Debugging]] page.
 
 h2. The Sky's the Limit
 
