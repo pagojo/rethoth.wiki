@@ -7,4 +7,3 @@ We've seen Thoth running on the following websites:
 * "Steven Bedrick":http://www.bedrick.org/
 * "wonko.com":http://wonko.com/ (developer's site)
 * "zoot":http://blog.zootzone.com/
-* "stonean":http://stonean.com
