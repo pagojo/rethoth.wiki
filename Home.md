@@ -3,7 +3,7 @@
 An Awesome Ruby Blog Engine
 ===========================
 
-**Note:** Thoth is only lightly maintained these days (for my own personal use), and has little documentation outside of the source itself. I'm not terribly interested in supporting it. You're welcome to use it and hack on it, but be warned that you're on your own.
+**Note: Thoth is only lightly maintained these days (for my own personal use), and has little documentation outside of the source itself. I'm not terribly interested in supporting it. You're welcome to use it and hack on it, but be warned that you're on your own.**
 
 Thoth is a blog engine written in Ruby and based on [Ramaze](http://ramaze.net/) and [Sequel](http://sequel.rubyforge.org/). Its simple, elegant architecture, minimalist feature set, and extensible codebase make it both fast and easy to customize.
 
