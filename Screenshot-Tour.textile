@@ -38,7 +38,7 @@ Once you're logged in, you can create blog posts and static pages, upload media 
 
 p{clear:both;}. Thoth supports freeform tagging on blog posts to help you keep things organised and searchable. As you type a tag name, 
 
-!{border:1px solid #cfcfcf;}images/07_post_tagged_posts.png!
+!{border:1px solid #cfcfcf;}images/07_tagged_posts.png!
 
 Thoth displays a list of existing tags matching what you've typed so far to help you find exactly the right tag.
 
