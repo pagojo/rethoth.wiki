@@ -1,8 +1,25 @@
-When you run @thoth -d start@ to start Thoth, what you're actually doing is starting an instance of Ramaze using Thin to handle connections. By default, Thoth listens for connections on port 7000 of all network adapters. You can change this by editing @thoth.conf@.
+When you run @thoth -d start@ to start Thoth, what happens is that an instance of Thoth (which uses Ramaze) is executed inside a Rack compliant web application container (Ramaze adapter as it is called) in order to handle the incoming HTTP connections. By default, this Ramaze adapter is Webrick and it listens for connections on port 7000. You can change these default settings by editing @thoth.conf@. You could use other Web application containers such as Thin, Puma or Unicorn for example.
 
-If you wanted to, you could configure Thoth to listen on port 80 and then you could use it as your sole public web server. That's probably not ideal, though, if you want detailed access logs, or if you need to host multiple websites on the same server. For this reason, it's usually best to use another server such as Apache, Nginx, or Lighttpd to proxy requests to Thoth.
+e.g.,
 
-Below are some example config files illustrating how to configure different servers to run Thoth. Primary development and testing of Thoth is done using Apache, so your mileage with the other servers may vary. If you run into problems or would like to suggest an improvement, please leave a comment.
+<pre>
+# Server settings.
+  server:
+    # Server adapter to use. This can be any adapter Ramaze supports.
+    adapter: webrick
+
+    # IP address on which Thoth should listen for connections. Specify 0.0.0.0
+    # if you want Thoth to listen on all addresses.
+    address: 0.0.0.0
+
+    # Port on which the Thoth server should listen for connections.
+    port: 7000
+
+</pre>
+
+You could, also for example, configure Thoth to listen on port 80 and use it as your sole public web server. That's probably not ideal if you want detailed access logs, to serve other static files, or if you need to host multiple websites on the same server. For this reason, it is usually best to use another Web server such as Apache, Nginx, or Lighttpd to proxy requests to Thoth.
+
+Below are some example config files illustrating how to configure different servers to run Thoth. Primary development and testing of Thoth is done using Nginx, so your mileage with the other servers may vary. If you run into problems or would like to suggest an improvement, please do.
 
 Shared hosting environments using CGI or FastCGI are not currently supported.
 
@@ -26,6 +43,8 @@ Enable @mod_proxy@ and @mod_proxy_http@. Then use a virtual host config like the
 </pre>
 
 h2. Nginx
+
+Following is the simplest setup you can have on Nginx. Use it as a baseline if you want to do more advanced setups (e.g., with multiple application containers).
 
 <pre>
 server {

@@ -1,86 +1,97 @@
-A Thoth plugin is really just a Ruby module that lives in the @Thoth::Plugin@ namespace. Plugins can be distributed as RubyGems or you can just drop them into a @/plugin@ directory under your Thoth home directory.
+h2. Thoth plugins
 
-When you call a method like @Thoth::Plugin::Foo.bar@ from a view (or even from another plugin), Thoth first looks for a file named @thoth_foo.rb@ in the @/plugin@ directory. If it doesn't find the file, then it looks for a gem named @thoth_foo@. Once found, the plugin will be loaded automatically. It couldn't be any easier.
+A Thoth plugin is really just a Ruby module that lives in the @Thoth::Plugin@ namespace. Plugins can just be placed into the @/plugin@ directory under your Thoth home directory (e.g., @~/myblog/plugin@) or in the Thoth installation (e.g., @path/lib/thoth/plugin/@). Thoth plugins can be distributed as RubyGems as well. If you don't distribute them as RubyGems, or if you are in development, remember that if you put them in the Thoth installation directory they will be overwritten next time you upgrade Thoth. 
+
+When you call a method like @Thoth::Plugin::Foo.bar@ from a view (or even from another plugin), Thoth first looks for a file named @thoth_foo.rb@ in the project's @/plugin@ directory and then in Thoth's installation  @/plugin@ directory. If it doesn't find the file, then it looks for a gem named @thoth_foo@. Once found, the plugin will be loaded automatically.
+
+If you have a plugin (or different versions of the same plugin) under your project's @/plugin@ directory as well as under Thoth's, then the one in your project's directory will be loaded. Remember that there is no versioning in Thoth plugins, the name is the only identifier.
 
 h2. Writing a Plugin
 
-Let's write a simple plugin that grabs the last five status updates from someone's Twitter feed and returns them in an array.
-
-Create a file in your @/plugin@ directory named @thoth_twitter.rb@ and open it in your favorite text editor. 
-
-Here's the plugin code in its entirety (yes, this is really all of it):
+To write a simple plugin , let's say @myplugin@, just create a file in your blog's @/plugin@ directory named @thoth_myplugin.rb@ and open it in your favourite text editor. Then follow the example structure bellow. 
 
 <pre>
-require 'json'
-require 'open-uri'
+require 'some_deps'
 
-module Thoth; module Plugin
-  module Twitter
+module Thoth 
+  module Plugin
+    module Myplugin
+      
+      # example method 
+      def self.hello(name)
+        "hello #{name}"
+      end
 
-    def self.recent_tweets(user)
-      url = "http://twitter.com/statuses/user_timeline/#{user}.json?count=5"
-      JSON.parse(open(url).read).collect {|item| item['text']}
     end
-
-  end
-end; end
+  end 
+end
 </pre>
 
-h2. Calling a Plugin
+It is that simple!
 
-It'd be nice to have your recent tweets displayed just above the first blog post on your blog's index page, don't you think? Let's make that happen. If you've read the [[Creating Custom Themes]] guide, you probably already have some idea of what to do now, but I'll reiterate just to make sure.
+h2. Calling a Plugin from a custom theme
 
-First, create a new directory under your Thoth home directory to hold your custom views, then copy the default @view/index.rhtml@ file into it, since that's the file you'll want to modify. If you're not sure where the default views are, run @thoth --help@ to find out.
+You will typically use a plugin from a custom view of a theme that you may be working on. 
+
+If you've read the [[Creating Custom Themes]] guide, you probably already have some idea of what to do. Let's break it down once more.
+
+Let say your blog is called @myblog@ and thus the Thoth home directory to hold your custom views is @myblog/view@. 
+
+You may start by copying the default @view/index.rhtml@, If you're not sure where the default views are, run @thoth --help@ to find out.
 
 <pre>
-mkdir -p ~/mysite/custom/view
-cp /path/to/default/view/index.rhtml ~/mysite/custom/view/
+cp /path/to/default/view/index.rhtml ~/myblog/view/
 </pre>
 
-Now open @~/mysite/custom/view/index.rhtml@ in your text editor. It should look something like this:
+Now open @~/myblog/view/index.rhtml@ in your text editor. It should look something like this:
 
 <pre>
-<% @posts.all do |post| %>
-  <%= render_template('post/compact', :post => post) %>
-<% end %>
-
-<%=
-render_template(:pager,
-    :prev_text => '« Newer stuff',
-    :next_text => 'Older stuff »')
-%>
-</pre>
-
-That loop up at the top is what displays the blog posts. Add your new Twitter feed just above it, like so:
-
-<pre>
-<div id="twitter">
-  <ul>
-    <% Thoth::Plugin::Twitter.recent_tweets('yourname').each do |tweet| %>
-      <li><%= tweet[:html] %></li>
-    <% end %>
-  </ul>
+<div class="hfeed">
+  <% @posts.all do |post| %>
+    <%= Thoth::PostController.render_view('compact', :post => post) %>
+  <% end %>
 </div>
 
-<% @posts.all do |post| %>
-  <%= render_template('post/compact', :post => post) %>
-<% end %>
+<%=
+render_view('util/pager',
+    :prev_text => '&laquo; Newer stuff',
+    :next_text => 'Older stuff &raquo;')
+%>
+
+</pre>
+
+and add a call to the example plugin just above it:
+
+<pre>
+<div id="hi">
+<h2><%= Thoth::Plugin::Myplugin.hello("my friend") %></h2>
+</div>
+
+<div class="hfeed">
+  <% @posts.all do |post| %>
+    <%= Thoth::PostController.render_view('compact', :post => post) %>
+  <% end %>
+</div>
 
 <%=
-render_template(:pager,
-    :prev_text => '« Newer stuff',
-    :next_text => 'Older stuff »')
+render_view('util/pager',
+    :prev_text => '&laquo; Newer stuff',
+    :next_text => 'Older stuff &raquo;')
 %>
 </pre>
 
-Save the file, restart Thoth, browse to your site, and you should see a lovely Twitter feed staring back at you. Well, maybe not lovely since we haven't added any styles for it, but at least it works. How easy was that?
+Save the file, restart Thoth, browse to your site and you should see at the top your blog greeting you with "hello my friend". Easy huh?
+
+h2. The built-in Tags plugin
+
+For a more complete example look into your Thoth's installation for @lib/thoth/plugin/thoth_tags.rb@
 
 h2. Debugging
 
 If you run into an issue with a plugin, or need information on the information coming out of Thoth, try running in <code>irb</code>.  Full instructions are on the [[Debugging]] page.
 
-h2. The Sky's the Limit
+h2. The Sky is the Limit
 
-This is obviously a very basic example just to get you started; there's virtually no limit to what you can do with plugins. Your plugins have the full power of Ruby at their disposal. And since Ruby allows you to modify other classes at runtime, you can even override pieces of Thoth's core functionality if you want to.
+This is obviously a very basic example just to get you started; there's no limit to what you can do with plugins. Your plugins run in the context of Thoth and have the full power of Ruby at their disposal. Also, since Ruby allows you to modify other classes at runtime, you can even override pieces of Thoth's core functionality if you want to.
 
-Be creative! And be sure to let us know about the awesome plugins you create.
+Be creative and let us know about the awesome plugins that you create.

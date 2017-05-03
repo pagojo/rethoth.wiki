@@ -26,4 +26,4 @@ Yes. Thoth uses a very simple but very effective form of comment spam prevention
 
 h2. What hosting services support Thoth?
 
-In general, any host that gives you root access or allows you to run custom software should support Thoth. If you're having trouble finding one, we recommend "Slicehost":http://www.slicehost.com/.
+In general, any host that gives you root access or allows you to run custom software should support Thoth.

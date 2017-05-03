@@ -1,8 +1,11 @@
 This is a list of Thoth plugins (that we know about). Plugins with bolded names are included in the official Thoth gem.
 
 |_. Name |_. Author |_. Description |
-| *"thoth_delicious":http://thothblog.org/* | "Ryan Grove":mailto:ryan@wonko.com | Displays recent Delicious bookmarks |
-| *"thoth_flickr":http://thothblog.org/* | "Ryan Grove":mailto:ryan@wonko.com | Displays recent Flickr photos |
+| *"thoth_delicious":https://github.com/pagojo/rethoth* | "Ryan Grove":mailto:ryan@wonko.com | Displays recent Delicious bookmarks |
+| *"thoth_flickr":https://github.com/pagojo/rethoth* | "Ryan Grove":mailto:ryan@wonko.com | Displays recent Flickr photos |
+| *"thoth_tags":https://github.com/pagojo/rethoth* | "Ryan Grove":mailto:ryan@wonko.com | Displays the most commonly-used tags for posts on your blog |
+| *"thoth_twitter":https://github.com/pagojo/rethoth* | "Ryan Grove":mailto:ryan@wonko.com | Displays recent tweets [DEPRECATED] |
+| *"thoth_pinboard":https://github.com/pagojo/rethoth* | "Ryan Grove":mailto:ryan@wonko.com | Gets recent Pinboard bookmarks for the specified user|
 | "thoth_redirect":http://github.com/jaygooby/thoth-plugins/tree/master | "Jay Caines-Gooby":mailto:jay@gooby.org | Allows you to define string- or regex-based redirects using a YAML config file |
-| *"thoth_tags":http://thothblog.org/* | "Ryan Grove":mailto:ryan@wonko.com | Displays the most commonly-used tags for posts on your blog |
-| *"thoth_twitter":http://thothblog.org/* | "Ryan Grove":mailto:ryan@wonko.com | Displays recent tweets |
+| "thoth_aspect_stub":http://github.com/jaygooby/thoth-plugins/tree/master | "Jay Caines-Gooby":mailto:jay@gooby.org | Plugin stub showing how to access the before and after actions on a controller using the aspect helper. |
+

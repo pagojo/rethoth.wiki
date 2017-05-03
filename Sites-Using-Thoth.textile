@@ -1,9 +1,6 @@
-We've seen Thoth running on the following websites:
+Examples of sites running Thoth:
 
-* "AleksKrotoski.xom":http://alekskrotoski.com/
-* "Faerye Net":http://faerye.net/
-* "payperkick.com":http://blog.payperkick.com/
-* "Rohan Kennedy":http://www.rohankennedy.com/
+* "Jay Gaines-gooby":http://jay.gooby.org/
 * "Steven Bedrick":http://www.bedrick.org/
-* "wonko.com":http://wonko.com/ (developer's site)
-* "zoot":http://blog.zootzone.com/
+* "Faerye Net":http://faerye.net/
+* "wonko.com":http://wonko.com/archives (Ryan's site)
