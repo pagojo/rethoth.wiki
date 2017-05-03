@@ -2,11 +2,9 @@ This is a quick screenshot tour of Thoth's interface.
 
 Thoth is incredibly easy to customise. If you haven't done it already, check the [[Creating Custom Themes]] guide on how to do so. 
 
-Many of the images on this page are only thumbnails. Click on an image to view it at full size.
-
 h2. Welcome to Thoth
 
-!>{border:1px solid #cfcfcf;margin-left: 8px;}images/00_welcome_thumb.png!:images/00_welcome.png
+!>{border:1px solid #cfcfcf;margin-left: 8px;}images/00_welcome.png!:images/00_welcome.png
 
 A bare, completely default Thoth blog. This is the first thing you'll see when you browse to your new Thoth installation.
 
@@ -22,7 +20,7 @@ That's right, the login form was sitting right there under your nose and you did
 
 All you have to do is hit @Ctrl+Alt+a@, enter your username and password, and you'll be presented with Thoth's lovely context-sensitive admin toolbar, integrated right into whatever page you're currently looking at:
 
-!{border:1px solid #cfcfcf;}images/02_toolbar_thumb.png!:images/02_toolbar.png
+!{border:1px solid #cfcfcf;}images/02_toolbar.png!:images/02_toolbar.png
 
 Of course, you don't have to use the keyboard shortcut to log in if you don't want to. Keyboard shortcuts and fancy auto-expanding toolbars require JavaScript, and some people prefer to browse with JavaScript disabled. We're cool with that, and so is Thoth. You can always browse to http://yourblog.com/admin and log in.
 
@@ -30,21 +28,21 @@ h2. Admin Interface
 
 Once you're logged in, you can create blog posts and static pages, upload media and files to use in your posts, and browse through existing posts, pages, and comments.
 
-!<{border:1px solid #cfcfcf;margin-left: 8px;}images/03_post_new_thumb.png!:images/03_post_new.png
+!<{border:1px solid #cfcfcf;margin-left: 8px;}images/03_post_new.png!:images/03_post_new.png
 
-!<{border:1px solid #cfcfcf;margin-left: 8px;}images/04_posts_list_thumb.png!:images/04_posts_list.png
+!<{border:1px solid #cfcfcf;margin-left: 8px;}images/04_posts_list.png!:images/04_posts_list.png
 
-!<{border:1px solid #cfcfcf;margin-left: 8px;}images/05_pages_list_thumb.png!:images/05_pages_list.png
+!<{border:1px solid #cfcfcf;margin-left: 8px;}images/05_pages_list.png!:images/05_pages_list.png
 
-!<{border:1px solid #cfcfcf;margin-left: 8px;}images/06_comments_list_thumb.png!:images/06_comments_list.png
+!<{border:1px solid #cfcfcf;margin-left: 8px;}images/06_comments_list.png!:images/06_comments_list.png
 
 p{clear:both;}. Thoth supports freeform tagging on blog posts to help you keep things organised and searchable. As you type a tag name, 
 
-!{border:1px solid #cfcfcf;}07_post_tagged_posts.png!
+!{border:1px solid #cfcfcf;}images/07_post_tagged_posts.png!
 
 Thoth displays a list of existing tags matching what you've typed so far to help you find exactly the right tag.
 
-!{border:1px solid #cfcfcf;}08_tags_list.png!
+!{border:1px solid #cfcfcf;}images/08_tags_list.png!
 
 
 h2{clear:both;}. Keyboard Navigation
@@ -53,7 +51,7 @@ Talking of shortcuts, users can also navigate to the next and previous pages sim
 
 h2{clear:both;}. Comments
 
-!>{border:1px solid #cfcfcf;margin-left: 8px;}images/09_post_comment_thumb.png!:images/09_post_comment.png
+!>{border:1px solid #cfcfcf;margin-left: 8px;}images/09_post_comment.png!:images/09_post_comment.png
 
 Readers can comment on your blog posts via a friendly comment form that supports both Textile and sanitised XHTML for formatting and allows users to preview their comments before posting so they don't embarrass themselves with silly formatting mistakes. Thoth automatically displays Gravatar avatars for commenters to make them easy to identify.
 
