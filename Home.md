@@ -72,6 +72,4 @@ To build and install a gem from the code you just pulled, change to the Thoth so
 Mad Props
 ---------
 
-The lovely Thoth logo seen above was created by Arnaud Meuret.
-
 Thoth uses icons from the gorgeous [Silk icon set by famfamfam](http://www.famfamfam.com/lab/icons/silk/), which is licensed under the [Creative Commons Attribution 2.5 license](http://creativecommons.org/licenses/by/2.5/).
