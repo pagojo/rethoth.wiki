@@ -20,7 +20,7 @@ Features
   * **High performance** - Even with caching disabled, Thoth can handle 20 to 30 requests per second on a decent server without breaking a sweat. With caching on (which is the default configuration), that number jumps to upwards of 300 requests per second. 
 
 
-![[images/00_welcome_.png]]
+[[images/00_welcome.png]]
 
 
 Installing Thoth
