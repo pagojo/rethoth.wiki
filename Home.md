@@ -1,8 +1,8 @@
 
-An Awesome Ruby Blog Engine
+A simple to understand, run and maintain Ruby blogging platform
 ===========================
 
-Thoth is a blog engine written in Ruby and based on [Ramaze](http://ramaze.net/) and [Sequel](http://sequel.jeremyevans.net/). Its simple and elegant architecture, minimalist feature set and extensible codebase make it both fast and easy to customise.
+Thoth is an awesome blog engine written in Ruby and based on [Ramaze](http://ramaze.net/) and [Sequel](http://sequel.jeremyevans.net/). Its simple and elegant architecture, minimalist feature set and extensible codebase make it both fast and easy to customise.
 
 For a quick visual introduction to Thoth, check out the lovely [[Screenshot Tour]].
 
@@ -25,6 +25,7 @@ Features
 
 Installing Thoth
 ----------------
+**Until we migrate maintenance of the gem, please check the 'Getting the latest code' section first.**
 
 To install Thoth using RubyGems, open a terminal and type:
 
@@ -58,6 +59,8 @@ Once you've tested everything and you're ready to run Thoth in production, you'l
 
 Getting the latest code
 -----------------------
+
+**Until we migrate maintenance of the gem, this is the way to install Thoth**
 
 If you'd like to contribute to Thoth or if you just want to run the very latest code, clone the git repository:
 
