@@ -1,28 +1,28 @@
-This is a quick screenshot tour of Thoth's interface. 
+This is a quick screenshot tour of Rethoth's interface. 
 
-Thoth is incredibly easy to customise. If you haven't done it already, check the [[Creating Custom Themes]] guide on how to do so. 
+Rethoth is incredibly easy to customise. If you haven't done it already, check the [[Creating Custom Themes]] guide on how to do so. 
 
-h2. Welcome to Thoth
+h2. Welcome to Rethoth
 
 !>{border:1px solid #cfcfcf;margin-left: 8px;}images/00_welcome.png!:images/00_welcome.png
 
-A bare, completely default Thoth blog. This is the first thing you'll see when you browse to your new Thoth installation.
+A bare, completely default Rethoth blog. This is the first thing you'll see when you browse to your new Rethoth installation.
 
-Out of the box, Thoth is clean and uncluttered. You're more than welcome to add your own clutter in the form of plugins, theme elements and other customisations. It is entirely up to you.
+Out of the box, Rethoth is clean and uncluttered. You're more than welcome to add your own clutter in the form of plugins, theme elements and other customisations. It is entirely up to you.
 
 h2{clear:both;}. Logging In
 
-When you're ready to log in and check out Thoth's admin features, press @Ctrl+Alt+a@ to bring down the login toolbar.
+When you're ready to log in and check out Rethoth's admin features, press @Ctrl+Alt+a@ to bring down the login toolbar.
 
 !{border:1px solid #cfcfcf;}images/01_login.png!
 
 That's right, the login form was sitting right there under your nose and you didn't even realise it. No need to remember a special admin URL; you've got the admin interface at your fingertips no matter where you are on your blog.
 
-All you have to do is hit @Ctrl+Alt+a@, enter your username and password, and you'll be presented with Thoth's lovely context-sensitive admin toolbar, integrated right into whatever page you're currently looking at:
+All you have to do is hit @Ctrl+Alt+a@, enter your username and password, and you'll be presented with Rethoth's lovely context-sensitive admin toolbar, integrated right into whatever page you're currently looking at:
 
 !{border:1px solid #cfcfcf;}images/02_toolbar.png!:images/02_toolbar.png
 
-Of course, you don't have to use the keyboard shortcut to log in if you don't want to. Keyboard shortcuts and fancy auto-expanding toolbars require JavaScript, and some people prefer to browse with JavaScript disabled. We're cool with that, and so is Thoth. You can always browse to http://yourblog.com/admin and log in.
+Of course, you don't have to use the keyboard shortcut to log in if you don't want to. Keyboard shortcuts and fancy auto-expanding toolbars require JavaScript, and some people prefer to browse with JavaScript disabled. We're cool with that, and so is Rethoth. You can always browse to http://yourblog.com/admin and log in.
 
 h2. Admin Interface
 
@@ -36,11 +36,11 @@ Once you're logged in, you can create blog posts and static pages, upload media 
 
 !<{border:1px solid #cfcfcf;margin-left: 8px;}images/06_comments_list.png!:images/06_comments_list.png
 
-p{clear:both;}. Thoth supports freeform tagging on blog posts to help you keep things organised and searchable. As you type a tag name, 
+p{clear:both;}. Rethoth supports freeform tagging on blog posts to help you keep things organised and searchable. As you type a tag name, 
 
 !{border:1px solid #cfcfcf;}images/07_tagged_posts.png!
 
-Thoth displays a list of existing tags matching what you've typed so far to help you find exactly the right tag.
+Rethoth displays a list of existing tags matching what you've typed so far to help you find exactly the right tag.
 
 !{border:1px solid #cfcfcf;}images/08_tags_list.png!
 
@@ -53,22 +53,22 @@ h2{clear:both;}. Comments
 
 !>{border:1px solid #cfcfcf;margin-left: 8px;}images/09_post_comment.png!:images/09_post_comment.png
 
-Readers can comment on your blog posts via a friendly comment form that supports both Textile and sanitised XHTML for formatting and allows users to preview their comments before posting so they don't embarrass themselves with silly formatting mistakes. Thoth automatically displays Gravatar avatars for commenters to make them easy to identify.
+Readers can comment on your blog posts via a friendly comment form that supports both Textile and sanitised XHTML for formatting and allows users to preview their comments before posting so they don't embarrass themselves with silly formatting mistakes. Rethoth automatically displays Gravatar avatars for commenters to make them easy to identify.
 
-Thoth provides simple, painless protection against automated comment spam without resorting to frustrating Captchas. And for those rare occasions when something unwanted does end up getting through, deleting a comment is as easy as clicking the convenient "Delete" icon that's displayed next to each comment when you're logged in as the administrator.
+Rethoth provides simple, painless protection against automated comment spam without resorting to frustrating Captchas. And for those rare occasions when something unwanted does end up getting through, deleting a comment is as easy as clicking the convenient "Delete" icon that's displayed next to each comment when you're logged in as the administrator.
 
 h2{clear:both;}. Feeds and Microformats
 
-Thoth provides RSS 2.0 and Atom 1.0 feeds of recent blog posts and comments, as well as comment feeds for each individual post so you and your readers can easily follow interesting discussions and be notified of replies in a feed reader.
+Rethoth provides RSS 2.0 and Atom 1.0 feeds of recent blog posts and comments, as well as comment feeds for each individual post so you and your readers can easily follow interesting discussions and be notified of replies in a feed reader.
 
-In addition to the RSS and Atom feeds, Thoth's main page and individual blog posts are marked up using the "hAtom microformat":http://microformats.org/wiki/hatom.
+In addition to the RSS and Atom feeds, Rethoth's main page and individual blog posts are marked up using the "hAtom microformat":http://microformats.org/wiki/hatom.
 
-As if that's not enough, Thoth also automatically generates an up-to-date "sitemap":http://sitemaps.org/ that makes your blog posts and pages more easily indexable by search engines.
+As if that's not enough, Rethoth also automatically generates an up-to-date "sitemap":http://sitemaps.org/ that makes your blog posts and pages more easily indexable by search engines.
 
 h2. Search
 
-Speaking of search engines Thoth uses the full power of  Google search using a site-restricted query; 
+Speaking of search engines Rethoth uses the full power of Google search using a site-restricted query; 
 
 h2{clear:both;}. And Much, Much More
 
-These are just screenshots. To truly appreciate how simple and awesome Thoth is, visit one of the [[sites using Thoth]] or [[install it yourself|Home]] and play around!
+These are just screenshots. To truly appreciate how simple and awesome Rethoth is, visit one of the [[sites using Rethoth]] or [[install it yourself|Home]] and play around!

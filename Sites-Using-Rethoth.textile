@@ -1,4 +1,4 @@
-Examples of sites running Thoth:
+Examples of sites running Rethoth or its predecessor Thoth:
 
 * "Jay Gaines-gooby":http://jay.gooby.org/
 * "Steven Bedrick":http://www.bedrick.org/

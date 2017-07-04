@@ -1,10 +1,17 @@
 
 A simple to understand, run and maintain Ruby blogging engine
 ===========================
+ 
+Rethoth is  written in Ruby and based on [Ramaze](http://ramaze.net/) and [Sequel](http://sequel.jeremyevans.net/). Its simple and elegant architecture, minimalist feature set and extensible codebase make it both fast and easy to customise.
 
-Thoth is an awesome blog engine written in Ruby and based on [Ramaze](http://ramaze.net/) and [Sequel](http://sequel.jeremyevans.net/). Its simple and elegant architecture, minimalist feature set and extensible codebase make it both fast and easy to customise.
+For a quick visual introduction to Rethoth, check out the lovely [[Screenshot Tour]].
 
-For a quick visual introduction to Thoth, check out the lovely [[Screenshot Tour]].
+Rethoth demonstrates how to easily build a useful MVC-style app in Ruby without having to deal directly with meta-programming and DSL magic. It is an example of how to build a web application in Ruby without the need to learn Rails and ActiveRecord.
+   
+Rethoth is ideal for newcomers to Ruby who have experience with other web frameworks and want to quickly appreciate the language and become productive with it.
+
+Rethoth used to be called Thoth, but we had to change its name due to a namespace clash on RubyGems.org.
+Rethoth is a modern port, to 2017, of the original Thoth created by @ryangrove.
 
 Features
 --------
@@ -23,46 +30,45 @@ Features
 [[images/00_welcome.png]]
 
 
-Installing Thoth
+Installing Rethoth
 ----------------
-**Until we migrate maintenance of the gem, please check the 'Getting the latest code' section first.**
 
 To install Thoth using RubyGems, open a terminal and type:
 
-	$ gem install thoth
+	$ gem install rethoth
 
-Depending on your database preferences, you'll also need to install either the `mysql2` gem or the `sqlite3-ruby` gem to provide the database drivers necessary for whichever database you choose to use.
+Depending on your database preferences, you'll also need to install either the `mysql2` gem or the `sqlite3` gem to provide the database drivers necessary for whichever database you choose to use.
 
-Running Thoth
+Running Rethoth
 -------------
 
-First, create a new Thoth home directory. This is where your blog's config file and any customisations will live:
+The executable is still called `thoth`.
+
+First, create a new Rethoth home directory. This is where your blog's config file and any customisations will live:
 
     $ thoth --create myblog
     $ cd myblog
 
 Now open up `thoth.conf` in your favourite editor and customise it to your liking (or you can leave it alone for now if you just want to get Thoth running quickly with all the default settings). There are lots of helpful comments to explain what all the different options are.
 
-Create the Thoth database by running:
+Create the Rethoth database by running:
 
     $ thoth --migrate
 
-When you're ready, start Thoth by running:
+When you're ready, start Rethoth by running:
 
     $ thoth
 
-If everything goes well, you should be able to access your new Thoth blog at <http://localhost:7000/> (or whatever port number you configured). That was easy, right?
+If everything goes well, you should be able to access your new Rethoth blog at <http://localhost:7000/> (or whatever port number you configured). That was easy, right?
 
-Once you've tested everything and you're ready to run Thoth in production, you'll want to start it as a daemon, like so:
+Once you've tested everything and you're ready to run Rethoth in production, you'll want to start it as a daemon, like so:
 
     $ thoth -d start
 
 Getting the latest code
 -----------------------
 
-**Until we migrate maintenance of the gem, this is the way to install Thoth**
-
-If you'd like to contribute to Thoth or if you just want to run the very latest code, clone the git repository:
+If you'd like to contribute to Rethoth or if you just want to run the very latest code, clone the git repository:
 
     $ git clone git://github.com/pagojo/rethoth.git
 
@@ -71,7 +77,7 @@ Or, if you don't have git, you can just download the latest source as a tarball:
     $ curl -L http://github.com/pagojo/rethoth/tarball/master -o pagojo-rethoth-master.tar.gz
     $ tar xzvf pagojo-rethoth-master.tar.gz
 
-To build and install a gem from the code you just pulled, change to the Thoth source directory and run:
+To build and install a gem from the code you just pulled, change to the Rethoth source directory and run:
 
     $ rake install
 
@@ -80,4 +86,4 @@ Mad Props
 
 The original Thoth logo was created by Arnaud Meuret.
 
-Thoth uses icons from the gorgeous [Silk icon set by famfamfam](http://www.famfamfam.com/lab/icons/silk/), which is licensed under the [Creative Commons Attribution 2.5 license](http://creativecommons.org/licenses/by/2.5/).
+Rethoth uses icons from the gorgeous [Silk icon set by famfamfam](http://www.famfamfam.com/lab/icons/silk/), which is licensed under the [Creative Commons Attribution 2.5 license](http://creativecommons.org/licenses/by/2.5/).

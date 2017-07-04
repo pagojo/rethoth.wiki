@@ -1,4 +1,4 @@
-Thoth comes with baked-in support for debugging via irb.  To launch your Thoth blog in irb, use the following code:
+Rethoth comes with baked-in support for debugging via irb.  To launch your Thoth blog in irb, use the following code:
 
 <pre>
 $ cd my_thoth_blog
@@ -6,7 +6,7 @@ $ thoth --irb
 irb(main):001:0>
 </pre>
 
-At this point you have a bare Thoth environment, but it has not yet been initialized.  If you need to do any debugging before setting up the Thoth environment, do it now.
+At this point you have a bare Rethoth environment, but it has not yet been initialised.  If you need to do any debugging before setting up the Rethoth environment, do it now.
 
 Most people will just proceed to the next step:
 <pre>
@@ -17,7 +17,7 @@ I [2010-09-05 18:56:18 $11360]  INFO | : Running in dev mode
 => [Innate::Cache, Innate::Node, Ramaze::Controller, Ramaze::Plugin, Thoth]
 irb(main):003:0>
 </pre>
-The above initializes the Thoth environment including caching and other Plugin hooks, but does not start the server just yet.
+The above initialises the Rethoth environment including caching and other plugin hooks, but does not start the server just yet.
 
 At this point you can safely make calls into plugins.  For example, using the Tags plugin:
 <pre>
@@ -26,7 +26,7 @@ I [2010-09-05 18:56:36 $11360]  INFO | : Loaded plugin: thoth_tags
 => '[[#<Thoth::Tag @values={:name=>"sparklystuff", :id=>1}>, 1], [#<Thoth::Tag @values={:name=>"shinystuff", :id=>2}>, 1]]
 </pre>
 
-When you are ready to start the Thoth server:
+When you are ready to start the Rethoth server:
 <pre>
 irb(main):005:0> Thoth::run
 I [2010-09-05 20:08:01 $11360]  INFO | : Thoth home: /Users/bklang/src/my_thoth_blog
