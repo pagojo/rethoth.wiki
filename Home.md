@@ -10,8 +10,7 @@ Rethoth demonstrates how to easily build a useful MVC-style app in Ruby without 
    
 Rethoth is ideal for newcomers to Ruby who have experience with other web frameworks and want to quickly appreciate the language and become productive with it.
 
-Rethoth used to be called Thoth, but we had to change its name due to a namespace clash on RubyGems.org.
-Rethoth is a modern port, to 2017, of the original Thoth created by @ryangrove.
+Rethoth used to be called Thoth, but we had to change its name due to a namespace clash on RubyGems.org. Rethoth is a modern port, to 2017, of the original Thoth created by @ryangrove.
 
 Features
 --------
@@ -33,18 +32,18 @@ Features
 Installing Rethoth
 ----------------
 
-To install Thoth using RubyGems, open a terminal and type:
+To install Rethoth using RubyGems, open a terminal and type:
 
 	$ gem install rethoth
 
-Depending on your database preferences, you'll also need to install either the `mysql2` gem or the `sqlite3` gem to provide the database drivers necessary for whichever database you choose to use.
+Depending on your choice of database, you'll also need to install either the `mysql2` gem or the `sqlite3` gem to provide the database drivers necessary for whichever database you choose to use. The instructions bellow assume you are working with SQLite3.
 
 Running Rethoth
 -------------
 
-The executable is still called `thoth`.
+The Rethoth executable is still called `thoth`.
 
-First, create a new Rethoth home directory. This is where your blog's config file and any customisations will live:
+First, create a new Rethoth home directory. This is where your blog's config file and any customisations will live. If you use SQLite3, this directory will hold your database files as well.
 
     $ thoth --create myblog
     $ cd myblog
@@ -54,6 +53,8 @@ Now open up `thoth.conf` in your favourite editor and customise it to your likin
 Create the Rethoth database by running:
 
     $ thoth --migrate
+
+**Note:** If you choose to use a server-based DBMS such as MySQL and MariaDB, you will have to create in your DBMS, the database, a Rethoth database user and her credentials before you can issue the ```thoth --migrate``` command.
 
 When you're ready, start Rethoth by running:
 
@@ -80,6 +81,14 @@ Or, if you don't have git, you can just download the latest source as a tarball:
 To build and install a gem from the code you just pulled, change to the Rethoth source directory and run:
 
     $ rake install
+
+Running in development mode
+-----------------------
+
+You may experiment with Rethoth in development mode using the ``` --dev``` switch.
+
+When you use SQLite3 Rethoth uses by default the ```db/dev.db``` file, whereas for production mode it uses the ```db/live.db``` file (both found under your blog's home directory).  In the case where you use a server-based DBMS you will have (as discussed above) to create the development database with the appropriate access control permissions yourself. When you do this, update the ```thoth.conf``` file and run ```thoth --dev``` to test.
+
 
 Mad Props
 ---------
